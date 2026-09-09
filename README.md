@@ -1,16 +1,18 @@
-## Hi there 👋
+## Lucas Oliveira
 
-<!--
-**LucasdeOrs/LucasdeOrs** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Frontend Engineer focused on the Angular ecosystem, working on enterprise
+web applications — financial ERPs, document management platforms and
+e-commerce ticketing.
 
-Here are some ideas to get you started:
+**Currently:** Frontend Developer at Oreons IT, building Angular 19–21
+applications with a distributed team in Europe.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Working with:** Angular (v16–v21), TypeScript, RxJS, Signals, Reactive
+Forms, Jest, Cypress, Node.js, NestJS, PostgreSQL, Docker.
+
+**Learning right now:** NgRx, Nx monorepos and micro-frontends with
+Module Federation.
+
+Based in Brazil (UTC-3), fluent in English (C1), open to remote work.
+
+[LinkedIn](https://www.linkedin.com/in/lucasdeoliveira-angular) · lucasdeors@gmail.com
